@@ -28,7 +28,7 @@ A full-stack mobile application built with React Native (Expo), Node.js (Express
    ```bash
    node index.js
    ```
-   The backend will run on `http://localhost:5000`.
+   The backend will run on `http://localhost:5000`.live link:- https://frontend-nine-sigma-80.vercel.app/
 
 ## Frontend Setup
 
